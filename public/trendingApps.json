@@ -1,0 +1,154 @@
+[
+    {
+    "image": "https://i.ibb.co.com/9mPm97Wx/youtube.png",
+    "title": "YouTube",
+    "companyName": "Google LLC",
+    "id": 1,
+    "description": "YouTube is a video-sharing platform where users upload, share, and watch tutorials, vlogs, music, and educational content. It offers channels, subscriptions, live streaming, and monetization through ads and memberships. Personalized recommendations enhance viewing experience worldwide.",
+    "size": 150,
+    "reviews": 12500000,
+    "ratingAvg": 4.7,
+    "downloads": "5B+",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 200000 },
+      { "name": "3 star", "count": 500000 },
+      { "name": "4 star", "count": 2000000 },
+      { "name": "5 star", "count": 9200000 }
+    ],
+    "work": "Watch Share Earn"
+  },
+  {
+    "image": "https://i.ibb.co.com/C57kFcy7/download-4.png",
+    "title": "Facebook",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 2,
+    "description": "Facebook connects people through posts, photos, and videos. It includes groups, stories, and marketplace features. Businesses run ads and engage customers, making it a key global social networking platform.",
+    "size": 120,
+    "reviews": 11000000,
+    "ratingAvg": 4.4,
+    "downloads": "3.4B+",
+    "ratings": [
+      { "name": "1 star", "count": 500000 },
+      { "name": "2 star", "count": 300000 },
+      { "name": "3 star", "count": 800000 },
+      { "name": "4 star", "count": 2500000 },
+      { "name": "5 star", "count": 7200000 }
+    ],
+    "work": "Connect Share Engage"
+  },
+  {
+    "image": "https://i.ibb.co.com/pvGjnh54/download.jpg",
+    "title": "Instagram",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 3,
+    "description": "Instagram is a visual social platform where users share photos and videos via posts, stories, and reels. Businesses and creators use it for marketing, collaborations, and influencer campaigns.",
+    "size": 110,
+    "reviews": 9000000,
+    "ratingAvg": 4.6,
+    "downloads": "2B+",
+    "ratings": [
+      { "name": "1 star", "count": 200000 },
+      { "name": "2 star", "count": 150000 },
+      { "name": "3 star", "count": 400000 },
+      { "name": "4 star", "count": 1800000 },
+      { "name": "5 star", "count": 6500000 }
+    ],
+    "work": "Create Share Inspire"
+  },
+  {
+    "image": "https://i.ibb.co.com/jPVy2smx/download-1.png",
+    "title": "Twitter (X)",
+    "companyName": "X Corp.",
+    "id": 4,
+    "description": "Twitter, rebranded as X, allows users to post short updates, images, and videos. It’s a hub for news, trends, and public discussions with millions of active users worldwide.",
+    "size": 50,
+    "reviews": 7000000,
+    "ratingAvg": 4.2,
+    "downloads": "1.5B+",
+    "ratings": [
+      { "name": "1 star", "count": 300000 },
+      { "name": "2 star", "count": 250000 },
+      { "name": "3 star", "count": 600000 },
+      { "name": "4 star", "count": 1500000 },
+      { "name": "5 star", "count": 5000000 }
+    ],
+    "work": "Tweet Share Connect"
+  },
+  {
+    "image": "https://i.ibb.co.com/cStpdRvY/wapp-1.jpg",
+    "title": "WhatsApp Messenger",
+    "companyName": "Meta Platforms, Inc.",
+    "id": 5,
+    "description": "WhatsApp provides free messaging, voice, and video calls. It supports group chats, media sharing, and business communication with end-to-end encryption for secure conversations globally.",
+    "size": 75,
+    "reviews": 14000000,
+    "ratingAvg": 4.8,
+    "downloads": "5B+",
+    "ratings": [
+      { "name": "1 star", "count": 100000 },
+      { "name": "2 star", "count": 50000 },
+      { "name": "3 star", "count": 200000 },
+      { "name": "4 star", "count": 1000000 },
+      { "name": "5 star", "count": 13000000 }
+    ],
+    "work": "Chat Call Share"
+  },
+  {
+    "image": "https://i.ibb.co.com/d0jL4P58/download-2.png",
+    "title": "Spotify",
+    "companyName": "Spotify AB",
+    "id": 6,
+    "description": "Spotify offers streaming for millions of songs and podcasts. It lets users discover new artists, create playlists, and enjoy music offline with premium features.",
+    "size": 90,
+    "reviews": 8000000,
+    "ratingAvg": 4.6,
+    "downloads": "1B+",
+    "ratings": [
+      { "name": "1 star", "count": 150000 },
+      { "name": "2 star", "count": 100000 },
+      { "name": "3 star", "count": 300000 },
+      { "name": "4 star", "count": 1200000 },
+      { "name": "5 star", "count": 6250000 }
+    ],
+    "work": "Listen Discover Enjoy"
+  },
+  {
+    "image": "https://i.ibb.co.com/s9RLrn5J/download-3.png",
+    "title": "Slack",
+    "companyName": "Slack Technologies / Salesforce",
+    "id": 7,
+    "description": "Slack is a team collaboration platform offering channels, DMs, and integrations with hundreds of apps. It streamlines communication for remote and hybrid teams.",
+    "size": 100,
+    "reviews": 3000000,
+    "ratingAvg": 4.5,
+    "downloads": "200M+",
+    "ratings": [
+      { "name": "1 star", "count": 50000 },
+      { "name": "2 star", "count": 30000 },
+      { "name": "3 star", "count": 100000 },
+      { "name": "4 star", "count": 500000 },
+      { "name": "5 star", "count": 2300000 }
+    ],
+    "work": "Work Chat Collaborate"
+  },
+  {
+    "image": "https://i.ibb.co.com/TJYfwPh/images-1.png",
+    "title": "Google Play Store",
+    "companyName": "Google LLC",
+    "id": 8,
+    "description": "The Play Store is Android’s app marketplace offering apps, games, books, and movies. It provides secure downloads, automatic updates, and smart recommendations.",
+    "size": 80,
+    "reviews": 5000000,
+    "ratingAvg": 4.3,
+    "downloads": "3B+",
+    "ratings": [
+      { "name": "1 star", "count": 100000 },
+      { "name": "2 star", "count": 80000 },
+      { "name": "3 star", "count": 200000 },
+      { "name": "4 star", "count": 800000 },
+      { "name": "5 star", "count": 3800000 }
+    ],
+    "work": "Explore Download Enjoy"
+  }
+]
