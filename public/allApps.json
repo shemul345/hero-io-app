@@ -1,12 +1,12 @@
 [
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/YouTube_logo_%282013-2017%29.png",
+    "image": "https://i.ibb.co.com/9mPm97Wx/youtube.png",
     "title": "YouTube",
     "companyName": "Google LLC",
     "id": 1,
-    "description": "YouTube is a video-sharing platform where users upload, share, and watch tutorials, vlogs, music, and educational content. It offers channels, subscriptions, live streaming, and monetization through ads and memberships. Personalized recommendations enhance viewing experience worldwide.",
+    "description": "YouTube is a globally recognized video-sharing platform that allows users to upload, view, and interact with a wide range of content. From educational tutorials and tech guides to entertainment, music videos, and vlogs, it offers a diverse selection that caters to virtually every interest. The platform’s intuitive interface allows users to subscribe to channels, create playlists, and access trending videos, making content discovery effortless and personalized.\n\nBeyond video watching, YouTube provides live streaming, community posts, and interactive features such as comments, polls, and super chats. Creators can monetize their content through ads, memberships, and premium features, while the detailed analytics dashboard helps them track engagement, audience demographics, and watch time. These tools make YouTube an essential platform for creators seeking to grow audiences and build communities around their content.\n\nFor viewers, YouTube delivers a highly personalized experience with recommendations based on viewing history and preferences. Features like ‘watch later’, curated playlists, and notifications enhance convenience and engagement. Whether used for learning, entertainment, or professional growth, YouTube functions as a hub for global connectivity, knowledge sharing, and creative expression, making it an indispensable part of digital life for millions worldwide.",
     "size": 150,
-    "reviews": 12500000,
+    "reviews": 1250,
     "ratingAvg": 4.7,
     "downloads": "5B+",
     "ratings": [
@@ -19,13 +19,13 @@
     "work": "Watch Share Earn"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg",
+    "image": "https://i.ibb.co.com/C57kFcy7/download-4.png",
     "title": "Facebook",
     "companyName": "Meta Platforms, Inc.",
     "id": 2,
-    "description": "Facebook connects people through posts, photos, and videos. It includes groups, stories, and marketplace features. Businesses run ads and engage customers, making it a key global social networking platform.",
+    "description": "Facebook is a comprehensive social networking platform that connects people globally through posts, photos, and videos. Users can create personal profiles, follow friends, join groups, and share life updates seamlessly. The platform supports various content formats including text, images, stories, and videos, enabling rich social interactions and community engagement.\n\nThe platform also includes marketplace, events, and business pages, allowing both individuals and organizations to promote products, organize activities, and interact with audiences. Businesses can leverage targeted advertising and analytics to reach customers effectively, while users can explore relevant content tailored to their interests. Groups and pages foster community building and help users stay informed on specific topics or hobbies.\n\nFacebook personalizes the experience through its news feed, notifications, and algorithm-driven content suggestions. Features such as live video, story highlights, and friend recommendations keep users engaged and connected. Whether for social networking, professional outreach, entertainment, or information sharing, Facebook has established itself as a central hub for personal connections and global communication, making it indispensable in modern digital life.",
     "size": 120,
-    "reviews": 11000000,
+    "reviews": 1100,
     "ratingAvg": 4.4,
     "downloads": "3.4B+",
     "ratings": [
@@ -38,13 +38,13 @@
     "work": "Connect Share Engage"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Instagram_logo.svg",
+    "image": "https://i.ibb.co.com/pvGjnh54/download.jpg",
     "title": "Instagram",
     "companyName": "Meta Platforms, Inc.",
     "id": 3,
-    "description": "Instagram is a visual social platform where users share photos and videos via posts, stories, and reels. Businesses and creators use it for marketing, collaborations, and influencer campaigns.",
+    "description": "Instagram is a visual-focused social media platform that allows users to share photos, videos, stories, and reels with friends, followers, and the wider community. Its simple, aesthetic interface encourages creative expression through filters, effects, captions, and hashtags. Users can follow friends, influencers, and brands to stay updated on trends, lifestyle, and entertainment content.\n\nBusinesses and content creators utilize Instagram as a marketing and branding tool, taking advantage of features like reels, shopping tags, ads, and analytics. Influencers can engage their audiences through collaborations, sponsored content, and live sessions, making it a powerful platform for promotion and community interaction. The Explore page and algorithmic recommendations enhance discoverability, ensuring users find content tailored to their interests.\n\nInstagram provides a personalized experience by tracking user preferences and engagement patterns. Notifications, story highlights, and saved collections improve content management and ease of access. Beyond social interaction, Instagram inspires creativity, promotes engagement, and supports professional and personal growth, making it a widely influential platform in digital communication and visual storytelling.",
     "size": 110,
-    "reviews": 9000000,
+    "reviews": 900,
     "ratingAvg": 4.6,
     "downloads": "2B+",
     "ratings": [
@@ -57,13 +57,13 @@
     "work": "Create Share Inspire"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Twitter_logo.svg",
+    "image": "https://i.ibb.co/jPVy2smx/download-1.png",
     "title": "Twitter (X)",
     "companyName": "X Corp.",
     "id": 4,
-    "description": "Twitter, rebranded as X, allows users to post short updates, images, and videos. It’s a hub for news, trends, and public discussions with millions of active users worldwide.",
+    "description": "Twitter, now rebranded as X, is a social media platform where users share short posts, images, and videos called tweets. It is widely used for real-time updates, public discussions, and trend tracking, connecting people with news, events, and communities around the world.\n\nThe platform encourages engagement through retweets, likes, replies, and threaded conversations. Organizations, journalists, and influencers use X to announce campaigns, share insights, and rapidly communicate information to a large audience. Hashtags and trending topics enable users to join global conversations and discover relevant content.\n\nX personalizes the user experience by prioritizing content based on interactions, preferences, and trending topics. Notifications, lists, and bookmarks provide additional ways to manage content and stay informed. Whether for professional networking, news consumption, or social interaction, X serves as a vital platform for timely information sharing and community engagement worldwide.",
     "size": 50,
-    "reviews": 7000000,
+    "reviews": 700,
     "ratingAvg": 4.2,
     "downloads": "1.5B+",
     "ratings": [
@@ -76,13 +76,13 @@
     "work": "Tweet Share Connect"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ab/WhatsApp_logo.svg",
+    "image": "https://i.ibb.co.com/cStpdRvY/wapp-1.jpg",
     "title": "WhatsApp Messenger",
     "companyName": "Meta Platforms, Inc.",
     "id": 5,
-    "description": "WhatsApp provides free messaging, voice, and video calls. It supports group chats, media sharing, and business communication with end-to-end encryption for secure conversations globally.",
+    "description": "WhatsApp Messenger is a globally used communication platform that offers free text messaging, voice calls, and video calls. It enables users to communicate individually or in groups while supporting multimedia sharing, including photos, videos, and documents. Its simple interface makes it easy to connect with friends, family, and colleagues.\n\nEnd-to-end encryption ensures privacy and security for all conversations, making WhatsApp a trusted platform for personal and professional use. Businesses can use WhatsApp Business to provide customer support, share updates, and facilitate communication with clients efficiently.\n\nThe app enhances connectivity with features like status updates, group chats, notifications, and cross-device syncing. WhatsApp combines convenience, security, and speed to provide a seamless global messaging experience, making it a central tool for everyday communication, collaboration, and social interaction.",
     "size": 75,
-    "reviews": 14000000,
+    "reviews": 1400,
     "ratingAvg": 4.8,
     "downloads": "5B+",
     "ratings": [
@@ -95,13 +95,13 @@
     "work": "Chat Call Share"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Spotify_icon.svg",
+    "image": "https://i.ibb.co.com/d0jL4P58/download-2.png",
     "title": "Spotify",
     "companyName": "Spotify AB",
     "id": 6,
-    "description": "Spotify offers streaming for millions of songs and podcasts. It lets users discover new artists, create playlists, and enjoy music offline with premium features.",
+    "description": "Spotify is a leading music and podcast streaming platform that provides access to millions of tracks, albums, and audio content from artists around the world. Users can explore a variety of genres, discover new releases, and create personalized playlists to suit their moods, activities, or occasions.\n\nThe platform offers curated playlists, algorithmically generated recommendations, and social sharing options, allowing users to connect with friends and follow their favorite artists. Premium subscriptions unlock offline listening, ad-free experiences, and higher-quality audio streaming, enhancing the user experience.\n\nSpotify also serves as a promotional and marketing tool for artists and creators, with analytics for tracking audience engagement and growth. From casual listeners to music enthusiasts, Spotify combines discovery, personalization, and connectivity, making it a hub for music enjoyment, learning about new trends, and global audio experiences.",
     "size": 90,
-    "reviews": 8000000,
+    "reviews": 800,
     "ratingAvg": 4.6,
     "downloads": "1B+",
     "ratings": [
@@ -114,13 +114,13 @@
     "work": "Listen Discover Enjoy"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Slack_Icon_Colored.svg",
+    "image": "https://i.ibb.co.com/s9RLrn5J/download-3.png",
     "title": "Slack",
     "companyName": "Slack Technologies / Salesforce",
     "id": 7,
-    "description": "Slack is a team collaboration platform offering channels, DMs, and integrations with hundreds of apps. It streamlines communication for remote and hybrid teams.",
+    "description": "Slack is a team collaboration platform that helps organizations streamline communication through channels, direct messages, and app integrations. It provides a centralized workspace where teams can coordinate projects, share files, and maintain discussions in real time.\n\nWith built-in search, notifications, and workflow automation, Slack allows teams to manage tasks efficiently, reduce email overload, and improve productivity. Integrations with hundreds of apps, bots, and tools further enhance collaboration and simplify work processes.\n\nSlack also supports remote and hybrid teams, offering video and voice calls, file sharing, and collaboration features that help maintain alignment and engagement. By combining messaging, task management, and productivity tools, Slack becomes an essential platform for modern teamwork and organizational communication.",
     "size": 100,
-    "reviews": 3000000,
+    "reviews": 300,
     "ratingAvg": 4.5,
     "downloads": "200M+",
     "ratings": [
@@ -133,13 +133,13 @@
     "work": "Work Chat Collaborate"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Google_Play_Store_badge_EN.svg",
+    "image": "https://i.ibb.co/TJYfwPh/images-1.png",
     "title": "Google Play Store",
     "companyName": "Google LLC",
     "id": 8,
-    "description": "The Play Store is Android’s app marketplace offering apps, games, books, and movies. It provides secure downloads, automatic updates, and smart recommendations.",
+    "description": "Google Play Store is the official app marketplace for Android devices, offering apps, games, books, and movies in a secure environment. Users can download, install, and update applications seamlessly, with automatic updates ensuring the latest features and security improvements.\n\nThe platform features personalized recommendations, trending lists, and detailed user reviews to help users discover content suited to their interests. Developers benefit from global exposure, monetization options, and analytics that track app performance and user engagement.\n\nPlay Store ensures safe, reliable, and convenient access to digital content. With curated suggestions, wish lists, and search functionalities, it enables users to explore entertainment, productivity, and educational tools efficiently, serving as the gateway to Android’s digital ecosystem.",
     "size": 80,
-    "reviews": 5000000,
+    "reviews": 500,
     "ratingAvg": 4.3,
     "downloads": "3B+",
     "ratings": [
@@ -152,13 +152,13 @@
     "work": "Explore Download Enjoy"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/TikTok_logo.svg",
+    "image": "https://i.ibb.co/N6xDTyS3/download-1.jpg",
     "title": "TikTok",
     "companyName": "ByteDance Ltd.",
     "id": 9,
-    "description": "TikTok allows users to create short videos with effects and sounds. It’s popular for entertainment, trends, and challenges, and uses powerful AI for personalized recommendations.",
+    "description": "TikTok is a short-video social platform where users create, share, and explore videos featuring music, effects, and trending challenges. It encourages creativity and self-expression, appealing to audiences of all ages around the world.\n\nThe platform’s AI-driven algorithm delivers personalized feeds, helping users discover trending content, viral challenges, and new creators. TikTok allows interactive engagement through duets, comments, likes, and live streams, building a vibrant global community.\n\nTikTok is a hub for entertainment, creativity, and social connection. From casual viewing to influencer campaigns and learning trends, it combines content discovery, engagement, and personalization to create a dynamic digital experience that captures attention worldwide.",
     "size": 95,
-    "reviews": 12000000,
+    "reviews": 1200,
     "ratingAvg": 4.5,
     "downloads": "3B+",
     "ratings": [
@@ -171,13 +171,13 @@
     "work": "Create Watch Share"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/LinkedIn_logo_initials.png",
+    "image": "https://i.ibb.co.com/1GHRQ5qP/download-2.jpg",
     "title": "LinkedIn",
     "companyName": "Microsoft Corp.",
     "id": 10,
-    "description": "LinkedIn connects professionals, offering tools for resumes, networking, and job searches. It also features articles, learning resources, and company insights.",
+    "description": "LinkedIn is a professional networking platform that connects individuals, businesses, and organizations. Users can create detailed profiles showcasing their experience, education, and skills while building a network of professional contacts.\n\nIt offers tools for job searching, recruiting, and career development. Users can share articles, participate in discussions, and engage with company pages to stay informed about industry trends and opportunities. Learning resources, such as courses and certifications, add further value.\n\nLinkedIn combines networking, skill-building, and career advancement into a single platform. By providing insights, job recommendations, and professional engagement tools, it helps users develop their careers, expand their networks, and remain competitive in the global workforce.",
     "size": 130,
-    "reviews": 6000000,
+    "reviews": 600,
     "ratingAvg": 4.4,
     "downloads": "1B+",
     "ratings": [
@@ -190,13 +190,13 @@
     "work": "Connect Learn Grow"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Netflix_icon.svg",
+    "image": "https://i.ibb.co.com/zH4hvJRc/download-14.png",
     "title": "Netflix",
     "companyName": "Netflix, Inc.",
     "id": 11,
-    "description": "Netflix is a streaming platform offering movies, TV shows, and originals. It allows offline downloads and personalized recommendations for subscribers worldwide.",
+    "description": "Netflix is a premium streaming platform that offers a vast library of movies, TV shows, and original content across various genres. Users can watch content on-demand, with options for offline downloads, multiple profiles, and parental controls.\n\nThe platform employs advanced algorithms to recommend shows and movies based on viewing history and preferences, providing a personalized experience. Content is continually updated, and Netflix Originals offer exclusive series and films that attract global audiences.\n\nNetflix provides entertainment for diverse tastes, supporting binge-watching, family viewing, and mobile streaming. By combining convenience, variety, and personalization, it has become one of the most influential platforms in modern entertainment worldwide.",
     "size": 220,
-    "reviews": 9000000,
+    "reviews": 900,
     "ratingAvg": 4.6,
     "downloads": "1B+",
     "ratings": [
@@ -209,13 +209,13 @@
     "work": "Stream Watch Chill"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Zoom_Communications_Logo.svg",
+    "image": "https://i.ibb.co.com/3yMMYTNd/download-5.png",
     "title": "Zoom",
     "companyName": "Zoom Video Communications",
     "id": 12,
-    "description": "Zoom offers video conferencing, webinars, and online meetings. It became essential for remote work, learning, and virtual events across industries.",
+    "description": "Zoom is a widely used video conferencing platform that enables virtual meetings, webinars, and collaborative sessions for businesses, educational institutions, and social groups. Its high-quality video and audio capabilities make remote communication seamless, bridging distance gaps effectively.\n\nThe platform offers features such as screen sharing, breakout rooms, chat, and recording, enhancing interaction and productivity during virtual sessions. Meeting scheduling, integration with calendars, and participant management tools help streamline online collaboration for teams of all sizes.\n\nZoom has become essential for remote work, online learning, and virtual events. Its accessibility across devices, combined with security features like meeting passwords and waiting rooms, ensures a reliable and professional experience. Zoom supports efficient communication and engagement, making it a cornerstone of modern remote collaboration.",
     "size": 90,
-    "reviews": 4500000,
+    "reviews": 450,
     "ratingAvg": 4.5,
     "downloads": "1B+",
     "ratings": [
@@ -228,13 +228,13 @@
     "work": "Meet Talk Collaborate"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Pinterest_Logo.svg",
+    "image": "https://i.ibb.co/pr9PH430/download-6.png",
     "title": "Pinterest",
     "companyName": "Pinterest, Inc.",
     "id": 13,
-    "description": "Pinterest is a visual discovery app where users save and share ideas for design, fashion, recipes, and DIY projects. It’s a hub for creative inspiration.",
+    "description": "Pinterest is a visual discovery platform where users can explore, save, and organize ideas for interests such as design, fashion, recipes, and DIY projects. Its visual search and pinning system allows users to create boards, collect inspiration, and plan projects efficiently.\n\nThe platform serves both individuals and businesses. Creators can showcase content, while brands can engage audiences and promote products through visually appealing pins. Personalized recommendations help users discover new ideas tailored to their preferences.\n\nPinterest fosters creativity, planning, and inspiration. With intuitive tools for searching, saving, and sharing content, users can turn ideas into actionable plans. From home decor to fashion trends, Pinterest provides a centralized hub for discovering and organizing ideas in a visually engaging environment.",
     "size": 60,
-    "reviews": 3000000,
+    "reviews": 300,
     "ratingAvg": 4.6,
     "downloads": "500M+",
     "ratings": [
@@ -247,13 +247,13 @@
     "work": "Discover Save Create"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Duolingo_logo.png",
+    "image": "https://i.ibb.co/5hq8hmjm/download-7.png",
     "title": "Duolingo",
     "companyName": "Duolingo, Inc.",
     "id": 14,
-    "description": "Duolingo gamifies language learning through short lessons and challenges. It offers 30+ languages and motivates users with streaks and XP rewards.",
+    "description": "Duolingo is an interactive language-learning app that gamifies the process of acquiring new languages. It offers short lessons, quizzes, and challenges across more than 30 languages, making learning engaging, fun, and accessible for users worldwide.\n\nThe app motivates learners through streaks, XP points, achievements, and regular reminders, encouraging consistent practice. Its adaptive algorithms personalize lessons based on the user’s performance, focusing on areas that require improvement to enhance retention and fluency.\n\nDuolingo combines gamification, structured lessons, and progress tracking to create a holistic learning experience. It caters to students, travelers, and language enthusiasts, providing the tools to practice reading, writing, listening, and speaking skills efficiently. Its engaging design helps learners maintain motivation and track their improvement over time.",
     "size": 70,
-    "reviews": 5000000,
+    "reviews": 500,
     "ratingAvg": 4.7,
     "downloads": "1B+",
     "ratings": [
@@ -266,13 +266,13 @@
     "work": "Learn Practice Speak"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Discord_logo_2015.svg",
+    "image": "https://i.ibb.co/mr8vHLqn/download-8.png",
     "title": "Discord",
     "companyName": "Discord Inc.",
     "id": 15,
-    "description": "Discord lets users chat via text, voice, and video. It’s popular among gamers and communities, supporting servers, roles, bots, and screen sharing.",
+    "description": "Discord is a communication platform popular among gamers, communities, and hobbyist groups. It allows users to chat via text, voice, and video, and organize conversations in servers with channels, roles, and permissions.\n\nThe platform supports integration with bots, streaming, screen sharing, and notifications, enhancing interactivity and community management. Users can create public or private servers, participate in events, and collaborate effectively with community members.\n\nDiscord facilitates engagement, collaboration, and social connection. It combines flexible communication tools with community-building features, making it a hub for interest-based groups, online gaming, and professional communities alike. Its intuitive interface and real-time communication make group coordination simple and efficient.",
     "size": 120,
-    "reviews": 7000000,
+    "reviews": 700,
     "ratingAvg": 4.7,
     "downloads": "1B+",
     "ratings": [
@@ -285,13 +285,13 @@
     "work": "Chat Play Connect"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Spotify_Stations_logo.svg",
+    "image": "https://i.ibb.co/wrNh6Npm/download-9.png",
     "title": "Google Maps",
     "companyName": "Google LLC",
     "id": 16,
-    "description": "Google Maps provides navigation, real-time traffic updates, and local business info. It’s essential for travel, deliveries, and exploring new areas worldwide.",
+    "description": "Google Maps is a navigation and mapping service providing real-time traffic updates, route planning, and detailed information on locations worldwide. Users can explore neighborhoods, find businesses, and get directions using interactive maps and street views.\n\nThe platform integrates features such as live traffic, public transit info, offline maps, and local reviews, helping travelers make informed decisions. Businesses can update their profiles and receive ratings and reviews, improving visibility and engagement with customers.\n\nGoogle Maps simplifies navigation, discovery, and exploration. Its combination of accurate maps, real-time updates, and user-generated content ensures travelers and locals alike can plan trips efficiently. From daily commutes to global travel, it serves as an indispensable tool for modern mobility.",
     "size": 200,
-    "reviews": 10000000,
+    "reviews": 100,
     "ratingAvg": 4.8,
     "downloads": "5B+",
     "ratings": [
@@ -304,13 +304,13 @@
     "work": "Find Navigate Explore"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Amazon_icon.svg",
+    "image": "https://i.ibb.co/Pz4qxVp2/download-10.png",
     "title": "Amazon Shopping",
     "companyName": "Amazon.com, Inc.",
     "id": 17,
-    "description": "Amazon is the world’s largest e-commerce platform offering shopping, reviews, and fast delivery. It also provides deals, wish lists, and secure payments.",
+    "description": "Amazon is the world’s largest e-commerce platform, providing users access to millions of products ranging from electronics and fashion to books and household items. The platform enables convenient shopping, detailed product reviews, and fast delivery options, making online shopping seamless.\n\nAmazon offers features like wish lists, personalized recommendations, daily deals, and secure payment methods. Sellers can leverage the platform to reach global customers, manage inventory, and analyze performance through analytics and promotional tools.\n\nAmazon combines convenience, variety, and reliability, making it a go-to platform for everyday purchases. Whether shopping for essentials, discovering new products, or tracking orders, users benefit from a trusted ecosystem that prioritizes user experience and efficiency.",
     "size": 180,
-    "reviews": 9000000,
+    "reviews": 900,
     "ratingAvg": 4.6,
     "downloads": "500M+",
     "ratings": [
@@ -323,13 +323,13 @@
     "work": "Shop Save Smile"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Adobe_Creative_Cloud_logo.svg",
+    "image": "https://i.ibb.co/JWdhqFWg/download-11.png",
     "title": "Adobe Photoshop Express",
     "companyName": "Adobe Inc.",
     "id": 18,
-    "description": "Photoshop Express is a mobile photo editor for quick image enhancement. It offers filters, retouch tools, and effects for social media-ready visuals.",
+    "description": "Adobe Photoshop Express is a mobile photo editing app that allows users to enhance, retouch, and transform images quickly. It offers a wide range of tools, including filters, effects, cropping, and color adjustments, making editing accessible for beginners and professionals alike.\n\nThe app supports social media-ready exports, allowing users to share enhanced visuals instantly. It also features intuitive controls, batch processing, and advanced correction tools to simplify complex edits and improve image quality.\n\nPhotoshop Express combines creativity, efficiency, and convenience, helping users produce professional-quality visuals on the go. Its seamless interface and powerful editing capabilities make it ideal for personal photography, social media content, and creative projects.",
     "size": 200,
-    "reviews": 5000000,
+    "reviews": 500,
     "ratingAvg": 4.6,
     "downloads": "100M+",
     "ratings": [
@@ -342,13 +342,13 @@
     "work": "Edit Enhance Share"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Microsoft_Office_2019_logo.svg",
+    "image": "https://i.ibb.co/4n2gmyGz/download-3.jpg",
     "title": "Microsoft Office",
     "companyName": "Microsoft Corp.",
     "id": 19,
-    "description": "Microsoft Office includes Word, Excel, and PowerPoint. It enables document creation, data analysis, and presentations for business and education.",
+    "description": "Microsoft Office is a suite of productivity applications including Word, Excel, PowerPoint, and more, designed for professional and educational use. It enables users to create documents, analyze data, design presentations, and manage tasks efficiently.\n\nThe platform provides collaborative features such as real-time editing, cloud storage integration, and sharing capabilities, enhancing teamwork and communication. Users benefit from templates, advanced formatting tools, and intelligent suggestions for improving content.\n\nMicrosoft Office supports productivity across multiple devices and platforms, making it indispensable for business, academic, and personal workflows. Its robust feature set, collaborative tools, and ease of use make it a central tool for creating, organizing, and sharing work efficiently.",
     "size": 250,
-    "reviews": 8000000,
+    "reviews": 800,
     "ratingAvg": 4.5,
     "downloads": "1B+",
     "ratings": [
@@ -361,13 +361,13 @@
     "work": "Write Calculate Present"
   },
   {
-    "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Drive_logo.png",
+    "image": "https://i.ibb.co/gnvLks3/download-12.png",
     "title": "Google Drive",
     "companyName": "Google LLC",
     "id": 20,
-    "description": "Google Drive offers cloud storage for files, documents, and backups. It syncs across devices and integrates with Docs, Sheets, and Gmail.",
+    "description": "Google Drive is a cloud storage solution that allows users to store, share, and synchronize files across devices. It supports documents, spreadsheets, presentations, images, and videos, making it a versatile tool for personal and professional use.\n\nIntegration with Google Docs, Sheets, Slides, and Gmail enables seamless collaboration, real-time editing, and file sharing. Users can manage permissions, access version history, and securely store important data with robust encryption and backup features.\n\nGoogle Drive enhances productivity, organization, and collaboration by providing a reliable, cloud-based workspace. Its intuitive interface, secure storage, and cross-platform access make it an essential platform for managing digital content efficiently in today’s connected world.",
     "size": 180,
-    "reviews": 7000000,
+    "reviews": 700,
     "ratingAvg": 4.7,
     "downloads": "5B+",
     "ratings": [

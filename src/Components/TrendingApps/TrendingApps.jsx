@@ -13,7 +13,7 @@ const TrendingApps = () => {
             <h1 className='text-3xl font-bold mb-3'>Trending Apps</h1>
             <p className='text-gray-600'>Explore All Trending Apps on the Market developed by us</p>
             </div>
-            <div className="grid grid-cols-4 gap-5">
+            <div className="grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-5">
                 {
                     promiseData.map(app =><TrendingApp key={app.id} app={app}></TrendingApp>)
                 }

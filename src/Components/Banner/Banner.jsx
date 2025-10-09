@@ -37,7 +37,7 @@ const Banner = () => {
             
             <div className='bg-gradient-to-r from-violet-600 to-purple-600 py-20'>
                 <h1 className='text-4xl font-bold text-white text-center'>Trusted by Millions, Built for You</h1>
-                <div className='flex justify-center items-center gap-32 text-center mt-6'>
+                <div className='flex flex-col md:flex-row justify-center items-center md:gap-20 lg:gap-32 text-center mt-6'>
                     <div className='text-white'>
                         <small>Total Downloads</small>
                         <h1 className='text-5xl font-extrabold my-3'>29.6M</h1>
