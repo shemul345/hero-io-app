@@ -15,6 +15,7 @@ export const router = createBrowserRouter([
     },
     {
         path: '/installation',
+        loader: () => fetch('./allApps.json'),
         Component: Installation
     },
     {
@@ -26,6 +27,6 @@ export const router = createBrowserRouter([
         path: '/appDetails/:id',
         loader: () => fetch('./trendingApps.json'),
         Component:AppDetails
-    }
+    },
 
 ])

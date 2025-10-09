@@ -6,6 +6,7 @@ import downloadImg from '../../assets/icon-downloads.png';
 import ratingImg from '../../assets/icon-ratings.png';
 import reviewImg from '../../assets/icon-review.png';
 import {BarChart,Bar,XAxis,YAxis,Tooltip,CartesianGrid,ResponsiveContainer} from 'recharts';
+import { addToStoredDB } from '../../Components/adToInstalledApp/adToInstalledApp';
 
 const AppDetails = () => {
 
@@ -14,6 +15,12 @@ const AppDetails = () => {
     const appData = useLoaderData();
     const singleAppData = appData.find(app => app.id === appId);
     const { work, image, size, title, reviews, ratingAvg, downloads, ratings, description } = singleAppData;
+
+
+    const handleInstall = id => {
+
+        addToStoredDB(id)
+    };
 
     return (
         <div>
@@ -41,7 +48,7 @@ const AppDetails = () => {
                                 <h1 className='text-3xl font-extrabold'>{reviews}K</h1>
                             </div>
                         </div>
-                        <button className='p-3 rounded-xl text-white mt-8 border-1 border-green-400 bg-green-400 font-bold'>Install Now ({size} MB)</button>
+                        <button onClick={()=>handleInstall(id)} className='p-3 rounded-xl text-white mt-8 border-1 border-green-400 bg-green-400 font-bold'>Install Now ({size} MB)</button>
                     </div>
                 </div>
 
@@ -72,3 +79,4 @@ const AppDetails = () => {
 };
 
 export default AppDetails;
+
