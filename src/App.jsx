@@ -10,7 +10,7 @@ function App({allApp}) {
   return (
     <>
       <Link to={`/appDetails/${id}`}>
-        <div className="bg-base-100 w-full shadow-sm mt-10 p-3">
+        <div className="bg-base-100 w-full h-[400px] shadow-sm my-10 p-3">
           <figure className=''>
             <img
               src={image}

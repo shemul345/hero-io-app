@@ -6,7 +6,8 @@ import downloadImg from '../../assets/icon-downloads.png';
 import ratingImg from '../../assets/icon-ratings.png';
 import reviewImg from '../../assets/icon-review.png';
 import {BarChart,Bar,XAxis,YAxis,Tooltip,CartesianGrid,ResponsiveContainer} from 'recharts';
-import { addToStoredDB } from '../../Components/adToInstalledApp/adToInstalledApp';
+import { addToStoredDB, getStoredApp } from '../../Components/adToInstalledApp/adToInstalledApp';
+import Swal from 'sweetalert2';
 
 const AppDetails = () => {
 
@@ -17,10 +18,29 @@ const AppDetails = () => {
     const { work, image, size, title, reviews, ratingAvg, downloads, ratings, description } = singleAppData;
 
 
-    const handleInstall = id => {
+    const handleInstall = (id) => {
+        const storedData = getStoredApp();
+        if (storedData.includes(id.toString())) {
+            Swal.fire({
+                icon: "info",
+                title: "Already Installed!",
+                text: "This app is already in your installed list.",
+                confirmButtonColor: "#6366F1"
+            });
+            return;
+        }
 
-        addToStoredDB(id)
+        addToStoredDB(id);
+
+        Swal.fire({
+            icon: "success",
+            title: "App Installed!",
+            text: "The app has been added to your installed list successfully.",
+            showConfirmButton: false,
+            timer: 2500
+        });
     };
+
 
     return (
         <div>
