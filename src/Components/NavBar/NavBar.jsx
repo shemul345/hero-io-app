@@ -3,12 +3,38 @@ import { Link, NavLink } from 'react-router';
 import logo from '../../assets/logo.png';
 import githubImg from '../../assets/github.png';
 import './NavBar.css';
+import { Download, House, HousePlus, LayoutGrid } from 'lucide-react';
 
 const NavBar = () => {
+
+    const linkStyle = ({ isActive }) =>
+        `flex items-center gap-2 px-3 py-2 rounded-lg transition duration-200 
+         ${isActive
+            ? 'bg-primary text-primary-content font-semibold shadow-md'
+            : 'text-gray-700 hover:bg-gray-100'
+        }`;
+
     const links = <>
-        <NavLink to='/'>Home</NavLink>
-        <NavLink to='/apps'>Apps</NavLink>
-        <NavLink to='/installation'>Installation</NavLink>
+        <NavLink
+            to='/'
+            className={linkStyle}>
+            <HousePlus></HousePlus>
+            <span>Home</span>
+        </NavLink>
+        
+        <NavLink
+            className={linkStyle}
+            to='/apps'>
+            <LayoutGrid></LayoutGrid>
+            <span>Apps</span>
+        </NavLink>
+        
+        <NavLink
+            className={linkStyle}
+            to='/installation'>
+            <Download></Download>
+            <span>Installation</span>
+        </NavLink>
     </>
 
     return (
